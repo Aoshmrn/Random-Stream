@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="header">
+        <h2 id="l_title">🎲 Random Stream</h2>
+        <span id="settingsBtn" title="Settings">⚙️</span>
+    </div>
+
+    <div id="mainView">
+        <div class="tabs">
+            <button id="tab_streams" class="tab-btn active" data-type="streams">Live Streams</button>
+            <button id="tab_clips" class="tab-btn" data-type="clips">Clips</button>
+        </div>
+
+        <div class="filter-group" id="clipTimeGroup" style="display: none;">
+            <label id="l_cliptime">Time Period:</label>
+            <select id="clipTimeSelect">
+                <option value="24h" id="l_time_24h">24 Hours</option>
+                <option value="7d" id="l_time_7d">7 Days</option>
+                <option selected value="30d" id="l_time_30d">30 Days</option>
+                <option value="all" id="l_time_all">All Time</option>
+            </select>
+        </div>
+        <div class="filter-group">
+            <label id="l_platform">Platform:</label>
+            <select id="platformSelect">
+                <option value="kick">🟩 Kick</option>
+                <option value="twitch">🟪 Twitch</option>
+                <option value="both" id="l_plat_both">🎲 Random (Both)</option>
+            </select>
+        </div>
+        <div class="filter-group" id="langGroup">
+            <label id="l_slang">Stream Language:</label>
+            <select id="langSelect">
+                <option value="all" id="l_slang_any">Any</option>
+                <option value="ru">Русский</option>
+                <option value="en">English</option>
+            </select>
+        </div>
+        <div class="filter-group">
+            <label id="l_cat">Category:</label>
+            <select id="categorySelect">
+                <option value="" id="l_cat_any">🎲 Any</option>
+                <option value="15">💬 Just Chatting</option>
+                <option value="8549">🚶 IRL</option>
+            </select>
+        </div>
+        <button id="openStreamBtn" class="btn-primary">Random stream</button>
+        <hr>
+        <button id="showListBtn" class="btn-text">📜 Show list</button>
+        <div id="streamsList" style="display: none;"></div>
+    </div>
+
+    <div id="settingsView" style="display: none;">
+        <h3 id="l_settings">Settings</h3>
+
+        <div class="filter-group">
+            <label id="l_uilang">UI Language:</label>
+            <select id="uiLangSelect">
+                <option value="en">English</option>
+                <option value="ru">Русский</option>
+            </select>
+        </div>
+
+        <div class="filter-group">
+            <label id="l_btnpos">Button Position:</label>
+            <div class="pos-grid">
+                <div class="gc" data-pos="tl"></div>
+                <div class="gc" data-pos="tc"></div>
+                <div class="gc" data-pos="tr"></div>
+                <div class="gc" data-pos="ml"></div>
+                <div class="gc" data-pos="mc"></div>
+                <div class="gc" data-pos="mr"></div>
+                <div class="gc" data-pos="bl"></div>
+                <div class="gc" data-pos="bc"></div>
+                <div class="gc" data-pos="br"></div>
+            </div>
+        </div>
+
+        <button id="backBtn" class="btn-text">⬅ Back</button>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+
+</html>

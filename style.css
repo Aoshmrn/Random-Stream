@@ -1,0 +1,154 @@
+body {
+    width: 280px;
+    padding: 15px;
+    font-family: sans-serif;
+    background: #1a1a1a;
+    color: white;
+}
+
+.filter-group {
+    margin-bottom: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.tabs {
+    display: flex;
+    margin-bottom: 15px;
+    background: #333;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.tab-btn {
+    flex: 1;
+    padding: 8px;
+    background: none;
+    border: none;
+    color: #888;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.tab-btn:hover {
+    color: white;
+}
+
+.tab-btn.active {
+    background: #53df23;
+    color: #1a1a1a;
+}
+
+label {
+    font-size: 12px;
+    color: #aaa;
+    margin-bottom: 3px;
+}
+
+select {
+    padding: 8px;
+    border-radius: 4px;
+    background: #333;
+    color: white;
+    border: 1px solid #444;
+}
+
+.btn-primary {
+    width: 100%;
+    padding: 10px;
+    background: #53df23;
+    border: none;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.btn-text {
+    background: none;
+    border: none;
+    color: #53df23;
+    cursor: pointer;
+    font-size: 12px;
+    padding: 0;
+    margin-top: 10px;
+}
+
+#streamsList {
+    margin-top: 10px;
+    background: #222;
+    padding: 5px;
+    max-height: 200px;
+    overflow-y: auto;
+    font-size: 11px;
+}
+
+.list-item {
+    padding: 3px 0;
+    border-bottom: 1px solid #333;
+}
+
+.kick {
+    color: #53df23;
+}
+
+.twitch {
+    color: #9146ff;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #333;
+    margin: 15px 0;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.header h2 {
+    margin: 0;
+    font-size: 18px;
+}
+
+#settingsBtn {
+    cursor: pointer;
+    font-size: 18px;
+    transition: transform 0.2s;
+}
+
+#settingsBtn:hover {
+    transform: rotate(45deg);
+}
+
+.pos-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 40px);
+    grid-gap: 5px;
+    margin-top: 5px;
+    justify-content: center;
+}
+
+.gc {
+    width: 40px;
+    height: 40px;
+    background: #333;
+    border: 2px solid #555;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.gc:hover {
+    background: #444;
+}
+
+.gc.active {
+    background: #53df23;
+    border-color: #53df23;
+}
